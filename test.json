@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "manim-server": {
+      "command": "/Users/Igor.Gerasimov/PycharmProjects/manim-mcp-server/venv/bin/python",
+      "args": [
+        "/Users/Igor.Gerasimov/PycharmProjects/manim-mcp-server/src/manim_server.py"
+      ],
+      "env": {
+        "MANIM_EXECUTABLE": "/Users/Igor.Gerasimov/PycharmProjects/manim-mcp-server/venv/bin/manim"
+      }
+    },
+    "browsermcp": {
+      "command": "npx",
+      "args": [
+        "@browsermcp/mcp@latest"
+      ]
+    }
+  },
+  "globalShortcut": ""
+}
